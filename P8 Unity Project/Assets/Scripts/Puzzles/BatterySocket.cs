@@ -47,24 +47,24 @@ public class BatterySocket : MonoBehaviour
 
     private void OnDisable()
     {
-        Debug.LogWarning($"[BatterySocket] '{name}' — OnDisable fired! snapInProgress={_snapInProgress}, batteryInserted={_batteryInserted}.\n" +
-                         new System.Diagnostics.StackTrace().ToString());
+        //Debug.LogWarning($"[BatterySocket] '{name}' — OnDisable fired! snapInProgress={_snapInProgress}, batteryInserted={_batteryInserted}.\n" +
+        //                 new System.Diagnostics.StackTrace().ToString());
     }
 
     private void OnDestroy()
     {
-        Debug.LogWarning($"[BatterySocket] '{name}' — OnDestroy fired! snapInProgress={_snapInProgress}.\n" +
-                         new System.Diagnostics.StackTrace().ToString());
+        //Debug.LogWarning($"[BatterySocket] '{name}' — OnDestroy fired! snapInProgress={_snapInProgress}.\n" +
+        //                 new System.Diagnostics.StackTrace().ToString());
     }
 
     private void Start()
     {
         // ── Configuration validation ──────────────────────────────────────────
-        Debug.Log($"[BatterySocket] '{name}' — Start. " +
-                  $"socketPlus={(socketPlus != null ? socketPlus.name : "NULL ⚠")}, " +
-                  $"socketMinus={(socketMinus != null ? socketMinus.name : "NULL ⚠")}, " +
-                  $"batteryTag='{batteryTag}', plusChildName='{plusChildName}', " +
-                  $"minusChildName='{minusChildName}', snapRadius={snapRadius}m");
+        //Debug.Log($"[BatterySocket] '{name}' — Start. " +
+        //          $"socketPlus={(socketPlus != null ? socketPlus.name : "NULL ⚠")}, " +
+        //          $"socketMinus={(socketMinus != null ? socketMinus.name : "NULL ⚠")}, " +
+        //          $"batteryTag='{batteryTag}', plusChildName='{plusChildName}', " +
+        //          $"minusChildName='{minusChildName}', snapRadius={snapRadius}m");
 
         if (socketPlus == null) Debug.LogError($"[BatterySocket] '{name}' — socketPlus is not assigned!", this);
         if (socketMinus == null) Debug.LogWarning($"[BatterySocket] '{name}' — socketMinus is not assigned (needed for snap rotation).", this);
