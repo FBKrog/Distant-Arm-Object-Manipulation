@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{5E06B9E6-BE65-41EF-BEA6-4D3D0A691377}" SchemaVersion="119">
 	<AudioObjects>
-		<WorkUnit Name="Default Work Unit" ID="{5E06B9E6-BE65-41EF-BEA6-4D3D0A691377}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{5E06B9E6-BE65-41EF-BEA6-4D3D0A691377}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="Bell_Play" ID="{18CF5D68-C485-4EFD-8A88-5E7414756FC8}" ShortID="375745430">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{99217432-B7C1-473A-9DF7-298803C7264A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{4FFC6B52-CB27-4B1C-97A4-67FFCADC9E31}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Bells, Misc, Bell, High, Ding SND154456 8" ID="{D46D63EB-DB39-4DE4-BB1F-C9C2D302E9D6}">
+							<Language>SFX</Language>
+							<AudioFile>Bells, Misc, Bell, High, Ding SND154456 8.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="655996990"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Bells, Misc, Bell, High, Ding SND154456 8" ID="{D46D63EB-DB39-4DE4-BB1F-C9C2D302E9D6}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
 	</AudioObjects>
 </WwiseDocument>

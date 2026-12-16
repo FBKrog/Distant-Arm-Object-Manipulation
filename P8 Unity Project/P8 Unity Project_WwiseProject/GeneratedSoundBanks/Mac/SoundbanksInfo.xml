@@ -22,6 +22,27 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{A5CE9F26-CF22-3C1F-1301-289629FDD933}">
+			<ShortName>Main</ShortName>
+			<Path>Main.bnk</Path>
+			<Media>
+				<File Id="655996990" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Bells, Misc, Bell, High, Ding SND154456 8.wav</ShortName>
+					<CachePath>SFX/Bells, Misc, Bell, High, Ding SND154456 8_818F3B66.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="3473224729" Name="Play_Bells__Misc__Bell__High__Ding_SND154456_8" DurationType="OneShot" DurationMin="0.9785208" DurationMax="0.9785208">
+					<MediaRefs>
+						<MediaRef Id="655996990"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+		<SoundBank Id="4072029455" Type="User" Language="SFX" Hash="{69F36C3D-97DC-4F03-9563-942449F7B9AB}">
+			<ShortName>New_SoundBank</ShortName>
+			<Path>New_SoundBank.bnk</Path>
+		</SoundBank>
 	</SoundBanks>
-	<FileHash>{3F4AAF0C-F4DD-953E-ECB6-8A9A284E0FDC}</FileHash>
+	<FileHash>{5F83E850-5A9C-8454-8D38-39201533A81B}</FileHash>
 </SoundBanksInfo>

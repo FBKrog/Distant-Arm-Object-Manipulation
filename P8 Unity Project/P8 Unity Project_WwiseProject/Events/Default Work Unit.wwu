@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{B9E6E5E0-8437-4F57-BAF5-42A606697EEE}" SchemaVersion="119">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{B9E6E5E0-8437-4F57-BAF5-42A606697EEE}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{B9E6E5E0-8437-4F57-BAF5-42A606697EEE}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Bells__Misc__Bell__High__Ding_SND154456_8" ID="{366524A0-D341-4930-8FE7-2E36219D9D50}">
+					<ChildrenList>
+						<Action Name="" ID="{0C951AA9-F96A-4ED6-972B-F63924CCDDEE}" ShortID="96009388">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Bell_Play" ID="{18CF5D68-C485-4EFD-8A88-5E7414756FC8}" WorkUnitID="{5E06B9E6-BE65-41EF-BEA6-4D3D0A691377}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

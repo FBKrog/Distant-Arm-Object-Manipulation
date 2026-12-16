@@ -1,0 +1,6 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3473224729	Play_Bells__Misc__Bell__High__Ding_SND154456_8			\Default Work Unit\Play_Bells__Misc__Bell__High__Ding_SND154456_8	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	655996990	Bell_Play	Y:\Downloads\Out Of Reach - Game Project\Untitled\Distant-Arm-Object-Manipulation\P8 Unity Project\P8 Unity Project_WwiseProject\.cache\Windows\SFX\Bells, Misc, Bell, High, Ding SND154456 8_818F3B66.wem		\Actor-Mixer Hierarchy\Default Work Unit\Bell_Play		94098
+

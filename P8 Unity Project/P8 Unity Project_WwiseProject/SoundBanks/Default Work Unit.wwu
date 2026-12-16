@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{C076D1CE-A71B-47E6-8BD7-6F79517E8477}" SchemaVersion="119">
 	<SoundBanks>
-		<WorkUnit Name="Default Work Unit" ID="{C076D1CE-A71B-47E6-8BD7-6F79517E8477}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{C076D1CE-A71B-47E6-8BD7-6F79517E8477}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="New_SoundBank" ID="{A61F0F76-A2D3-4842-BC19-5354293E3D3F}">
+					<ObjectInclusionList/>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+				<SoundBank Name="Main" ID="{46610E85-5FCC-4046-8EAE-94F2624B7431}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_Bells__Misc__Bell__High__Ding_SND154456_8" ID="{366524A0-D341-4930-8FE7-2E36219D9D50}" WorkUnitID="{B9E6E5E0-8437-4F57-BAF5-42A606697EEE}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundBanks>
 </WwiseDocument>
