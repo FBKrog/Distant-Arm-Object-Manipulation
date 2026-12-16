@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{A7008F0A-855F-459D-9ED2-B7710109A2C3}" SchemaVersion="119">
+	<InteractiveMusic>
+		<WorkUnit Name="Default Work Unit" ID="{A7008F0A-855F-459D-9ED2-B7710109A2C3}" PersistMode="Standalone"/>
+	</InteractiveMusic>
+</WwiseDocument>
