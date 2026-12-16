@@ -145,8 +145,20 @@ MonoBehaviour:
   rotationSmoothing: 25
   handPositionOffset: {x: 0, y: 0, z: 0}
   chestHeadOffset: 0.2
+  resetAction:
+    m_UseReference: 0
+    m_Action:
+      m_Name: 
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 842989fc-d782-47ce-8ff5-50e1314d6974
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: 0}
   loopSfxWhileExtended: 1
-  extendedLoopSfx: 33
+  disablePhysicsWhileGrabbing: 0
 --- !u!1 &301666797951260597
 GameObject:
   m_ObjectHideFlags: 0
@@ -510,7 +522,6 @@ MonoBehaviour:
   retractSpeed: 7
   retractOnTriggerPress: 0
   loopSfxWhileExtended: 1
-  extendedLoopSfx: 33
   validColor: {r: 6.2466173, g: 0.31233093, b: 0, a: 0.8509804}
   invalidColor: {r: 0, g: 0, b: 0, a: 0}
   invalidPressColor: {r: 4.12284, g: 0.24865171, b: 0.17891523, a: 0.6039216}
@@ -520,6 +531,7 @@ MonoBehaviour:
   minSpeedScale: 0.25
   maxSpeedScale: 1.5
   minHandDistance: 0.05
+  disablePhysicsWhileGrabbing: 0
 --- !u!120 &4465171979223027178
 LineRenderer:
   serializedVersion: 3
@@ -944,6 +956,9 @@ MonoBehaviour:
   orbTag: TPOrb
   homerRaycast: {fileID: 0}
   leftHandInteractor: {fileID: 7301566363545957074}
+  OnOrbConnected:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1153907711258021117
 GameObject:
   m_ObjectHideFlags: 0
@@ -2328,6 +2343,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9213540e8b00fb4abaef338a9ea5bf6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Respawnable
+  zoneName: 
   respawnPointTransform: {fileID: 0}
 --- !u!1 &1929745318263289077
 GameObject:
@@ -6733,10 +6749,11 @@ GameObject:
   m_Component:
   - component: {fileID: 4720564693901936325}
   - component: {fileID: 1872071629843698529}
-  - component: {fileID: 6753979804022288644}
   - component: {fileID: 3505087887450472242}
   - component: {fileID: 7787932249390982793}
   - component: {fileID: 7540942159156915926}
+  - component: {fileID: 1126276527809031648}
+  - component: {fileID: 4711617814855778995}
   - component: {fileID: 5622140220218610970}
   m_Layer: 2
   m_Name: Main Camera
@@ -6814,14 +6831,6 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!81 &6753979804022288644
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7781280962212410777}
-  m_Enabled: 1
 --- !u!114 &3505087887450472242
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6989,6 +6998,45 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.15
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1126276527809031648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7781280962212410777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcca2e1736d664eef9fb7a92d425c4c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkGameObj
+  m_listeners:
+    initialListenerList: []
+    useDefaultListeners: 1
+  isEnvironmentAware: 0
+  isStaticObject: 0
+  m_positionOffsetData:
+    KeepMe: 0
+    positionOffset: {x: 0, y: 0, z: 0}
+  scalingFactor: 1
+  m_posOffsetData: {fileID: 0}
+  listenerMask: 1
+--- !u!114 &4711617814855778995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7781280962212410777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f23dbf6f3f4a9442598e163ffd1d454c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkAudioListener
+  isDefaultListener: 1
+  bOverrideScalingFactor: 0
+  scalingFactor: -1
+  listenerId: 0
 --- !u!114 &5622140220218610970
 MonoBehaviour:
   m_ObjectHideFlags: 0
