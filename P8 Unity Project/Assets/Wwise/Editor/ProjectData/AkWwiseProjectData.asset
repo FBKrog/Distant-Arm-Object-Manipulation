@@ -66,8 +66,36 @@ MonoBehaviour:
     ParentPath: SoundBanks/Default Work Unit
     guid: ced176c01ba7e6478bd76f79517e8477
     GuidInternal: 
-    m_lastTime: -8584041541036579696
-    List: []
+    m_lastTime: -8584041449039287354
+    List:
+    - name: Main
+      guid: 850e6146cc5f46408eae94f2624b7431
+      id: 3161908922
+      PathAndIcons:
+      - ElementName: SoundBanks
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: ced176c01ba7e6478bd76f79517e8477
+      - ElementName: Main
+        ObjectType: 7
+        guid: 850e6146cc5f46408eae94f2624b7431
+      Path: SoundBanks/Default Work Unit/Main
+    - name: New_SoundBank
+      guid: 760f1fa6d3a24248bc195354293e3d3f
+      id: 4072029455
+      PathAndIcons:
+      - ElementName: SoundBanks
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: ced176c01ba7e6478bd76f79517e8477
+      - ElementName: New_SoundBank
+        ObjectType: 7
+        guid: 760f1fa6d3a24248bc195354293e3d3f
+      Path: SoundBanks/Default Work Unit/New_SoundBank
   EventWwu:
   - PhysicalPath: Events/Default Work Unit.wwu
     PathAndIcons:
@@ -80,8 +108,25 @@ MonoBehaviour:
     ParentPath: Events/Default Work Unit
     guid: e0e5e6b93784574fbaf542a606697eee
     GuidInternal: 
-    m_lastTime: -8584041541036612370
-    List: []
+    m_lastTime: -8584041449039322784
+    List:
+    - name: Play_Bells__Misc__Bell__High__Ding_SND154456_8
+      guid: a024653641d330498fe72e36219d9d50
+      id: 3473224729
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: e0e5e6b93784574fbaf542a606697eee
+      - ElementName: Play_Bells__Misc__Bell__High__Ding_SND154456_8
+        ObjectType: 3
+        guid: a024653641d330498fe72e36219d9d50
+      Path: Events/Default Work Unit/Play_Bells__Misc__Bell__High__Ding_SND154456_8
+      maxAttenuation: 0
+      maxDuration: 0.9785208
+      minDuration: 0.9785208
   RtpcWwu:
   - PhysicalPath: Game Parameters/Default Work Unit.wwu
     PathAndIcons:
